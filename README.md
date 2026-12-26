@@ -51,11 +51,11 @@ Open **Settings → Connectivity → Internet settings → Connect using**. Crea
 | --- | --- |
 | Account name | W707 Weather |
 | APN and carrier credentials | Copy from your working Internet account |
-| HTTP proxy address | Public IPv4 address of the VPS, digits and dots only |
+| HTTP proxy address | Public IPv4 address or domain of the VPS, digits and dots only |
 | HTTP proxy port | `8080` or the port selected with `--port` |
 | Proxy username and password | Leave blank |
 
-Save and select the account. If the phone offers a separate Java Internet profile, select the same account there. The server address `0.0.0.0` means listen on all IPv4 interfaces. Enter the VPS public IP on the phone.
+Save and select the account. If the phone offers a separate Java Internet profile, select the same account there. The server address `0.0.0.0` means listen on all IPv4 interfaces. Enter the VPS public IP (or domain) on the phone.
 
 ### 3. Choose a city
 
