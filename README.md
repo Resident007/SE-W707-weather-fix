@@ -51,7 +51,7 @@ Open **Settings → Connectivity → Internet settings → Connect using**. Crea
 | --- | --- |
 | Account name | W707 Weather |
 | APN and carrier credentials | Copy from your working Internet account |
-| HTTP proxy address | Public IPv4 address or domain of the VPS, digits and dots only |
+| HTTP proxy address | Public IPv4 address or domain of the VPS|
 | HTTP proxy port | `8080` or the port selected with `--port` |
 | Proxy username and password | Leave blank |
 
